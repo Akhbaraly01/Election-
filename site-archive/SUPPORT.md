@@ -1,28 +1,33 @@
-# NEIS support — indexed public text snapshot
+# NEIS Support — public snapshot
 
-Source: https://neis.ng/support  
-Captured from indexed public search result on 2026-12-04. Not a byte-for-byte page capture.
+**Captured:** 2026-12-04  
+**Source:** https://polls.neis.ng/support  
+**Archive status:** Public search-index transcription.
 
-## Support categories shown
+## Support categories listed
 
-- Results not showing / charts or data missing or outdated
-- Login and access issues
-- Subscription and payment
-- Data, API, and webhooks
-- General enquiries
+- Results not showing / charts or data missing or outdated.
+- Login and account access.
+- Subscription and payment.
+- Data, API and webhooks.
+- General enquiries.
 
-## Troubleshooting text captured
+## Public troubleshooting guidance displayed
 
-- Results: refresh and try another browser; check status indicators if information appears stale.
-- Login: use the password-reset flow; suspended accounts may require waiting or support intervention.
-- Subscription: review billing/subscription status and payment outcome.
-- Webhooks: ensure the endpoint accepts POST JSON, validate the `X-NEIS-Signature` header, inspect server logs, and use the dashboard test function if available.
-- Discrepancy flags: the page says a variance triggers review and does not automatically prove that a result is wrong.
-- PWA: the page describes browser installation on supported desktop/mobile browsers.
+The page says public results may be delayed by 15 minutes during elections to protect agent operations. If data remains stale after 30 minutes, it recommends refreshing, trying another browser, clearing cache, and checking the status indicator.
 
-## Security review note
+For login problems, it recommends the password-reset flow and waiting after account lockout. For subscriptions, it describes checking the plan and billing section.
 
-Webhook HMAC validation must include canonical raw-body handling, constant-time signature comparison, timestamp/replay protection, key rotation, strict content-type and payload validation, and idempotent event processing. Never log webhook secrets or full sensitive payloads.
+For webhook troubleshooting, it says the receiving endpoint should accept HTTP POST with JSON and validate an `X-NEIS-Signature` HMAC-SHA256 header. This is documentation of the public support page, not verification that a particular deployed endpoint or signing implementation is secure.
 
-## Source
-https://neis.ng/support
+## Discrepancy handling
+
+The page describes a discrepancy as a variance between agent submissions and official IReV data that is flagged for human review. It cautions that a flag does not itself prove a result is wrong.
+
+## Contact
+
+Consult the live page for current support channels.
+
+## Limits
+
+No private support tickets, customer details, account information, API keys, webhook secrets, or internal support-system records are included.
