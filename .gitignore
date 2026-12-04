@@ -1,0 +1,56 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
+credentials/
+*_secret*
+*_credential*
+
+# Database exports and backups
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.backup
+*.sqlite
+*.sqlite3
+database-dumps/
+backups/
+
+# Logs and runtime data
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# Private evidence and personal data
+private-evidence/
+sensitive-evidence/
+personal-data/
+production-data/
+user-exports/
+observer-records/
+
+# Build and dependency artifacts
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
