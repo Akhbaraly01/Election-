@@ -50,3 +50,17 @@ Every future result row should carry:
 ## Not included
 
 No candidate totals, EC8A images, IReV uploads, party-agent reports, private Situation Room records, unpublished returns, or production database extracts have been copied into this public repository.
+
+## Additional public-page check — 2026-12-04
+
+A later check of the NEIS homepage describes an Osun governorship example with 89.8% reporting, and advertises drill-down from polling units through wards, LGAs and states. This is a homepage coverage statement, not a complete downloadable candidate-by-polling-unit dataset and not INEC certification.
+
+Source: https://neis.ng/
+
+A publicly indexed INEC IReV presidential-election page displayed 176,846 polling units and zero submitted results at the time of the check. This is a page-specific observation only; it must not be generalized to every election or treated as proof that all IReV records are empty.
+
+Source: https://irev.inecnigeria.org/
+
+The homepage, NEIS results page, and IReV election page can describe different elections, snapshots, or states of publication. Preserve the exact source and capture time for every future record. Do not reconcile them by guessing, and do not convert a reporting percentage or missing sheet into vote totals.
+
+Additional source/API documentation has been catalogued in [ADDITIONAL_PUBLIC_SOURCE_REGISTER.md](ADDITIONAL_PUBLIC_SOURCE_REGISTER.md). No result-sheet images or candidate-result rows were downloaded in this check.
