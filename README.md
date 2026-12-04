@@ -15,12 +15,11 @@ This repository contains public-safe audit planning and assessment notes for a r
 
 ## Audit structure
 
-- docs/ — public-safe audit scope, findings, and plans.
-- public-resources/ — resources approved for redistribution after license, privacy, and terms review.
-- test-fixtures/ — synthetic data only.
-- security-tests/ — authorized, non-destructive tests.
-- scripts/ — reviewed audit utilities.
-- reports/ — sanitized reports only.
+- `docs/` — public-safe audit scope, findings, data model, replication feasibility, and test logs.
+- `data/` — public-source registers, acquisition log, geography and results status notes.
+- `site-archive/` — dated summaries of publicly indexed pages, observed routes, and official context notices.
+
+No original NEIS application source, private backend code, production database, or private operational files have been obtained or are represented as present.
 
 ## Status labels
 
@@ -30,6 +29,15 @@ This repository contains public-safe audit planning and assessment notes for a r
 - **NOT ATTEMPTED** — deliberately not performed.
 - **FAILED** — attempted and failed, with reason recorded.
 - **REQUIRES AUTHORIZATION** — requires owner permission or privileged access.
+
+## Current replication assessment
+
+- [Public website replication feasibility](docs/PUBLIC_WEBSITE_REPLICATION_FEASIBILITY.md)
+- [15-check public-surface test log](docs/PUBLIC_SURFACE_TEST_LOG.md)
+- [Observed public route and asset manifest](site-archive/REPLICATION_FILE_MANIFEST.md)
+- [INEC disavowal notice archive](site-archive/INEC_DISAVOWAL_NOTICE.md)
+
+The current inventory contains public-safe notes and page summaries only. It is not a full site clone. See the test log for the distinction between indexed page discovery and actual file downloads.
 
 ## Disclaimer
 
